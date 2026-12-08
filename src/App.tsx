@@ -321,7 +321,7 @@ export default function App() {
       {/* 100% edge-to-edge full-screen on mobile; centered phone frame only on desktop (md+) */}
       <div
         data-testid="app-shell"
-        className="vela-app-canvas relative flex h-[100dvh] min-h-[100dvh] w-full flex-col overflow-hidden rounded-none border-0 shadow-none ring-0 md:mx-auto md:my-6 md:h-[min(860px,calc(100dvh-48px))] md:min-h-0 md:max-w-[420px] md:rounded-[32px] md:shadow-[0_32px_84px_-16px_rgba(2,10,12,0.85)] md:ring-1 md:ring-white/[0.12]"
+        className="vela-app-canvas relative flex h-[100dvh] min-h-[100dvh] w-full flex-col overflow-hidden"
       >
         {!appState.hasCompletedOnboarding ? (
           <OnboardingFlow onComplete={handleCompleteOnboarding} />
