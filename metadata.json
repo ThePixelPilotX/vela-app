@@ -1,0 +1,6 @@
+{
+  "name": "Vela — Minimal To-Do List",
+  "description": "A calm, mobile-first to-do list application for creating, organizing, prioritizing, and completing tasks effortlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
